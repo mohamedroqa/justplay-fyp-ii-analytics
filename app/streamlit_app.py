@@ -20,7 +20,7 @@ st.set_page_config(
     page_title="JustPlay | FYP II Analytics",
     page_icon="🎮",
     layout="wide",
-    initial_sidebar_state="expanded",
+    initial_sidebar_state="auto",
 )
 
 st.markdown(
@@ -48,19 +48,27 @@ st.markdown(
       h2, h3 {color: var(--ink); font-weight: 700 !important;}
       [data-testid="stSidebar"] {
         background: linear-gradient(180deg, #17172B 0%, #242445 100%);
-        order: 2;
-        border-right: 0;
-        border-left: 1px solid rgba(255,255,255,.08);
         direction: rtl;
       }
-      [data-testid=stMain] {order: 1; direction: ltr;}
-      [data-testid=stSidebarCollapsedControl] {
-        left: auto !important;
-        right: 1rem !important;
+      [data-testid="stSidebar"][data-collapsed="true"] {
+        visibility: hidden;
       }
-      [data-testid=stSidebarHeader] button svg,
-      [data-testid=stSidebarCollapsedControl] button svg {
-        transform: scaleX(-1);
+      [data-testid=stMain] {direction: ltr;}
+      @media (min-width: 901px) {
+        [data-testid="stSidebar"] {
+          order: 2;
+          border-right: 0;
+          border-left: 1px solid rgba(255,255,255,.08);
+        }
+        [data-testid=stMain] {order: 1;}
+        [data-testid=stSidebarCollapsedControl] {
+          left: auto !important;
+          right: 1rem !important;
+        }
+        [data-testid=stSidebarHeader] button svg,
+        [data-testid=stSidebarCollapsedControl] button svg {
+          transform: scaleX(-1);
+        }
       }
       [data-testid="stSidebar"] * {color: #F5F6FF !important;}
       [data-testid="stSidebar"] [role="radiogroup"] label {
