@@ -827,13 +827,13 @@ def page_user_value() -> None:
         width="stretch", hide_index=True,
         column_config={
             "segment": "الشريحة",
-            "users": st.column_config.NumberColumn("المستخدمون", format=","),
-            "user_share": st.column_config.NumberColumn("حصة المستخدمين", format="%.2f%%"),
+            "users": st.column_config.NumberColumn("المستخدمون", format="%,.0f"),
+            "user_share": st.column_config.NumberColumn("حصة المستخدمين", format="percent"),
             "gross_revenue": st.column_config.NumberColumn("Gross", format="$%,.2f"),
             "cashout": st.column_config.NumberColumn("Cashout", format="$%,.2f"),
             "net_revenue": st.column_config.NumberColumn("Net", format="$%,.2f"),
             "avg_net_revenue_per_user": st.column_config.NumberColumn("Avg Net", format="$%.3f"),
-            "d7_rolling_activity_rate": st.column_config.NumberColumn("D7 Rolling", format="%.2f%%"),
+            "d7_rolling_activity_rate": st.column_config.NumberColumn("D7 Rolling", format="percent"),
         },
     )
     st.markdown(
