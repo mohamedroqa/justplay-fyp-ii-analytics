@@ -584,11 +584,11 @@ def page_retention() -> None:
             height=390,
             column_config={
                 "os_label": "الإصدار",
-                "users": st.column_config.NumberColumn("المستخدمون", format=","),
+                "users": st.column_config.NumberColumn("المستخدمون", format="%,.0f"),
                 "arpu": st.column_config.NumberColumn("ARPU", format="$%.3f"),
                 "avg_net_revenue_per_user": st.column_config.NumberColumn("Avg Net", format="$%.3f"),
-                "monetization_rate": st.column_config.NumberColumn("Monetization", format="%.2f%%"),
-                "d7_rolling_activity_rate": st.column_config.NumberColumn("D7 Rolling", format="%.2f%%"),
+                "monetization_rate": st.column_config.NumberColumn("Monetization", format="percent"),
+                "d7_rolling_activity_rate": st.column_config.NumberColumn("D7 Rolling", format="percent"),
             },
         )
     st.markdown(
@@ -671,13 +671,13 @@ def page_channels() -> None:
             width="stretch", hide_index=True, height=430,
             column_config={
                 "channel_clean": "القناة",
-                "users": st.column_config.NumberColumn("المستخدمون", format=","),
+                "users": st.column_config.NumberColumn("المستخدمون", format="%,.0f"),
                 "arpu": st.column_config.NumberColumn("ARPU", format="$%.3f"),
                 "avg_net_revenue_per_user": st.column_config.NumberColumn("Avg Net", format="$%.3f"),
-                "monetization_rate": st.column_config.NumberColumn("Monetization", format="%.2f%%"),
-                "d1_rolling_activity_rate": st.column_config.NumberColumn("D1", format="%.2f%%"),
-                "d7_rolling_activity_rate": st.column_config.NumberColumn("D7", format="%.2f%%"),
-                "d30_rolling_activity_rate": st.column_config.NumberColumn("D30", format="%.2f%%"),
+                "monetization_rate": st.column_config.NumberColumn("Monetization", format="percent"),
+                "d1_rolling_activity_rate": st.column_config.NumberColumn("D1", format="percent"),
+                "d7_rolling_activity_rate": st.column_config.NumberColumn("D7", format="percent"),
+                "d30_rolling_activity_rate": st.column_config.NumberColumn("D30", format="percent"),
             },
         )
     st.markdown(
@@ -754,12 +754,12 @@ def page_countries() -> None:
             width="stretch", hide_index=True,
             column_config={
                 "country": "الدولة",
-                "users": st.column_config.NumberColumn("المستخدمون", format=","),
+                "users": st.column_config.NumberColumn("المستخدمون", format="%,.0f"),
                 "arpu": st.column_config.NumberColumn("ARPU", format="$%.3f"),
                 "avg_net_revenue_per_user": st.column_config.NumberColumn("Avg Net", format="$%.3f"),
-                "monetization_rate": st.column_config.NumberColumn("Monetization", format="%.2f%%"),
-                "d7_rolling_activity_rate": st.column_config.NumberColumn("D7", format="%.2f%%"),
-                "d30_rolling_activity_rate": st.column_config.NumberColumn("D30", format="%.2f%%"),
+                "monetization_rate": st.column_config.NumberColumn("Monetization", format="percent"),
+                "d7_rolling_activity_rate": st.column_config.NumberColumn("D7", format="percent"),
+                "d30_rolling_activity_rate": st.column_config.NumberColumn("D30", format="percent"),
             },
         )
     st.markdown(
